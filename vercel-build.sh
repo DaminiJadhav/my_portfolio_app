@@ -15,4 +15,4 @@ flutter config --enable-web
 flutter pub get
 
 # Build Flutter web
-flutter build web --releas
+flutter build web --release
